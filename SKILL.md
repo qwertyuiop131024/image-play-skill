@@ -131,4 +131,4 @@ description: 图像生成类封面/海报制作 Skill。根据用户提供的玩
 | `references/analysis-workflow.md` | 拆解流程、取色与版式脚本用法、输出判读与注意事项 | 参考图拆解、运行脚本前后 |
 | `scripts/sample_color.py` | PIL 区域聚类取色，输出暗 / 中 / 亮 / 饱和典型 HEX | 需要从参考图实测取色时 |
 | `scripts/measure_layout.py` | 探测标题行带、字高、行距、左右边距与上下分区比例 | 需要实测版式比例时 |
-| `assets/` | 示例参考图与素材：`hero-reference.png` 角色母版、`cover-example.png` 爆款封面示例；仅作风格与形象参照，不加载进上下文 | 需要核对示例母版 / 成品样式时 |
+| `assets/` | 示例成品素材：`cover-example.png` 爆款封面成品示例；仅作风格参照，不加载进上下文。角色母版由使用时当次上传，不随包内置 | 需要核对成品样式时 |
