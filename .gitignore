@@ -1,5 +1,14 @@
+# Python 缓存
 __pycache__/
-*.pyc
-*.pyo
+*.py[cod]
+*.egg-info/
+.venv/
+
+# 本地打包交付物（不入库）
+*.zip
+
+# 系统与编辑器
 .DS_Store
 Thumbs.db
+.vscode/
+.idea/
